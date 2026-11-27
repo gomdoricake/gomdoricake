@@ -53,6 +53,8 @@ Focus: Infrastructure Scaling & Bottleneck Removal
 > - 📑 [**Technical Report(KR)**](https://github.com/user-attachments/files/24376622/default.zip) — *Deep dive into performance optimization metrics*
 ---
 
+## Volunteer
+> [**Code Club South Korea (Primary School)**](https://github.com/user-attachments/files/35492101/23_._SW._._.pdf)
 
 
 ## Community & Leadership 🌟
